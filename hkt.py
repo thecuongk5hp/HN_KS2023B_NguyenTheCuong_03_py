@@ -81,7 +81,7 @@ def save_data(rooms):
         writer.writerows(rooms)
 
 
-# ====================== HIỂN THỊ DANH SÁCH ======================
+# ====================== HIỂN THỊ DANH SÁCH =======================
 def show_rooms(rooms):
     print("\n===== DANH SÁCH PHÒNG =====")
 
